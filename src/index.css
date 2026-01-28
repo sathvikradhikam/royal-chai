@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .bg-cream { background-color: #FDF6E3; }
+  .bg-gold-light { background-color: #F4E4BC; }
+  .bg-gold-dark { background-color: #D4AF37; }
+  .bg-brown-warm { background-color: #8B4513; }
+  .text-cream { color: #FDF6E3; }
+  .text-gold-light { color: #F4E4BC; }
+  .text-gold-dark { color: #D4AF37; }
+  .text-brown-dark { color: #5D4037; }
+  .text-brown-warm { color: #8B4513; }
+}
